@@ -7,6 +7,8 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=jasurshukurov&label=Profile%20Views&color=58a6ff&style=flat" alt="Profile views">
 
+**[Shukurov.me](https://shukurov.me/)** · [Google-inspired portfolio source](https://github.com/jasurshukurov/shukurov.me-portfolio) · [Screenshot tour](https://github.com/jasurshukurov/shukurov.me-portfolio/blob/main/docs/screenshots/README.md)
+
 </div>
 
 ---
